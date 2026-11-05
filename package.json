@@ -1,0 +1,20 @@
+{
+  "name": "wix_contacts_impoter",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "load": "node load.js",
+    "add": "node add.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "csv-parse": "^5.6.0",
+    "csv-parser": "^3.2.0",
+    "libphonenumber-js": "^1.11.16",
+    "lodash": "^4.17.21",
+    "strip-bom-stream": "^5.0.0"
+  }
+}
